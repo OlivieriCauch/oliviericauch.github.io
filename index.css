@@ -54,7 +54,7 @@ h1, h2, h3 {
 
 @keyframes blink { 50% { opacity: 0; } }
 
-/* Estilo Ventana Menta / Pastel Principal */
+/* Estilo Ventana Menta / Pastel (Inspirado en la imagen) */
 .window {
     background: #ffffff;
     border: 2px solid #5b929e;
@@ -75,6 +75,7 @@ h1, h2, h3 {
     font-weight: bold;
     font-size: 12px;
     border-bottom: 2px solid #5b929e;
+    letter-spacing: 0.5px;
 }
 
 .title-bar-controls {
@@ -151,6 +152,7 @@ hr {
     border: 0;
     height: 2px;
     background: #b2d8d8;
+    border-bottom: 2px solid #ffffff;
     margin: 15px 0;
 }
 
