@@ -1,0 +1,175 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@400;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url("imagenes/wave2.gif");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: 'Tahoma', sans-serif;
+    color: #2b4c5f;
+    margin: 0;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1, h2, h3 {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 1rem;
+    color: #2b4c5f;
+}
+
+/* Loader */
+.loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #000;
+    transition: opacity 0.5s, visibility 0.5s;
+    z-index: 1000;
+}
+
+.loader--hidden {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.loader::after {
+    content: "CARGANDO...";
+    color: #33ff00;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 16px;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink { 50% { opacity: 0; } }
+
+/* Estilo Ventana Menta / Pastel Principal */
+.window {
+    background: #ffffff;
+    border: 2px solid #5b929e;
+    padding: 4px;
+    margin: 20px 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    width: 100%;
+    max-width: 900px;
+}
+
+.title-bar {
+    background: #eaf4f4;
+    color: #2b4c5f;
+    padding: 6px 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    font-size: 12px;
+    border-bottom: 2px solid #5b929e;
+}
+
+.title-bar-controls {
+    display: flex;
+    gap: 4px;
+}
+
+.control-btn {
+    width: 12px;
+    height: 12px;
+    border: 1px solid #5b929e;
+    background: #ffffff;
+    display: inline-block;
+}
+
+.window-content {
+    background: #ffffff;
+    padding: 20px;
+    margin-top: 4px;
+}
+
+/* Estructura Interna */
+.superdiv {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.col-gifs {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.col-gifs img {
+    width: 120px;
+    height: auto;
+    border: 2px solid #5b929e;
+}
+
+.saludos {
+    text-align: center;
+    flex: 1;
+}
+
+.coffee {
+    height: 100px;
+    width: auto;
+}
+
+.polar {
+    height: 100px;
+    width: auto;
+}
+
+.cockroach {
+    height: 70px;
+}
+
+.star {
+    height: 45px;
+}
+
+.stars-container {
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+    align-items: center;
+}
+
+hr {
+    border: 0;
+    height: 2px;
+    background: #b2d8d8;
+    margin: 15px 0;
+}
+
+.hr1 {
+    border: 0;
+    height: 2px;
+    background: #5b929e;
+    margin: 15px 0;
+}
+
+a {
+    color: #5b929e;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #2b4c5f;
+}
+
+.p1 { text-align: left; }
+.p2 { text-align: right; }
