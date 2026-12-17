@@ -1,135 +1,89 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="index.css">
-    <link rel="icon" type="image/png" href="imagenes/vivaldi_icon.png">
-    <title>Olivieri Cauch</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Valentín Olivieri. Diseño gráfico, desarrollo de software e ilustración. Estudiante de Desarrollo de Aplicaciones Multiplataforma.">
+  <meta name="theme-color" content="#f5f5ef">
+  <title>Valentín Olivieri — Diseño & desarrollo</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="header">
+    <a class="brand" href="#inicio" aria-label="Valentín Olivieri, inicio">vo<span>®</span></a>
+    <nav aria-label="Navegación principal">
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#formacion">Formación</a>
+    </nav>
+    <a class="header-contact" href="#contacto">Hablemos <span aria-hidden="true">↗</span></a>
+  </header>
 
-    <div class="loader"></div>
+  <main id="contenido">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-top"><span class="eyebrow"><span class="status-dot"></span> DISEÑO & DESARROLLO</span><span class="edition">PORTFOLIO PERSONAL / 01</span></div>
+      <h1 id="hero-title">Valentín<br>Olivieri<span class="title-dot">.</span></h1>
+      <div class="hero-bottom">
+        <p>Diseñador gráfico. Ingeniero de software.<br><span>Pensador libre.</span></p>
+        <a class="round-link" href="#sobre-mi"><span>Un poco sobre mí</span><span class="circle" aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div><span class="art-center"></span><span class="art-caption">CREATIVIDAD ∩ TECNOLOGÍA</span></div>
+    </section>
 
-    <audio autoplay loop src="musica/elixir_of_life_gunpoweder.mp3"></audio>
+    <section class="about section" id="sobre-mi" aria-labelledby="about-title">
+      <div class="section-label"><span>01 / SOBRE MÍ</span><span class="small-cross" aria-hidden="true">+</span></div>
+      <div class="section-content">
+        <h2 id="about-title">Entre lo visual<br>y lo <span class="serif">funcional.</span></h2>
+        <div class="about-copy"><p>Soy Valentín, estudiante de Desarrollo de Aplicaciones Multiplataforma, apasionado del diseño gráfico y el diseño de videojuegos.</p><p>Mi formación conecta la ilustración y el diseño con el desarrollo de software. Dos formas de explorar ideas, resolver problemas y dar forma a lo que imagino.</p></div>
+        <div class="disciplines"><span>Diseño gráfico</span><span>Desarrollo de software</span><span>Diseño de videojuegos</span></div>
+        <div class="skills-heading"><h3>Lenguajes que conozco</h3><span>MI CAJA DE HERRAMIENTAS</span></div>
+        <ul class="skills" aria-label="Lenguajes"><li><span>01</span>Java<span aria-hidden="true">↗</span></li><li><span>02</span>HTML<span aria-hidden="true">↗</span></li><li><span>03</span>PHP<span aria-hidden="true">↗</span></li><li><span>04</span>JavaScript<span aria-hidden="true">↗</span></li><li><span>05</span>Kotlin<span aria-hidden="true">↗</span></li><li><span>06</span>SQL<span aria-hidden="true">↗</span></li></ul>
+      </div>
+    </section>
 
-    <!-- VENTANA 1: DIGITAL ME -->
-    <div class="window">
-        <div class="title-bar">
-            <span>MI ESPACIO DIGITAL</span>
-        </div>
-        <div class="window-content">
-            <div class="superdiv">
-                <div class="col-gifs">
-                    <a href="https://zh.wikipedia.org/wiki/%E5%8F%B2%E7%91%9E%E5%85%8B"> 
-                        <img src="imagenes/bucle.gif" title="No hay escapatoria">
-                    </a>
-                    
-                        <img src="imagenes/buclefliped.gif" title="¿Qué dirás frente a las puertas perladas?">
-                    
-                </div>
+    <section class="projects section" id="proyectos" aria-labelledby="projects-title">
+      <div class="section-label"><span>02 / PROYECTOS</span><span class="small-cross" aria-hidden="true">+</span></div>
+      <div class="section-content">
+        <div class="section-title-row"><h2 id="projects-title">Mis <span class="serif">proyectos.</span></h2><span class="count">(01)</span></div>
+        <article class="project-placeholder" aria-labelledby="final-cut-title">
+          <div class="placeholder-symbol" aria-hidden="true">↗</div>
+          <div>
+            <span class="eyebrow">VIDEOJUEGO / GODOT</span>
+            <h3 id="final-cut-title">Final Cut</h3>
+            <p>Un prototipo de combate por turnos: elige tu personaje, recorre un mapa ramificado y prepara tu equipo para el duelo final. Juega contra la máquina o con otro jugador online.</p>
+            <a class="project-download" id="final-cut-download" href="downloads/FinalCut-Portfolio-Windows-2026-12-17.zip" download="FinalCut-Portfolio-Windows-2026-12-17.zip" data-parts="5">Descargar Final Cut · Windows 64 bits <span aria-hidden="true">↓</span></a>
+            <p class="download-status" role="status" aria-live="polite"></p>
+            <p>Extrae el ZIP y abre FinalCut.exe. Entra como invitado y elige VS COM para probarlo. El acceso inicial requiere Internet.</p>
+          </div>
+          <span class="project-index">[ PROTOTIPO JUGABLE ]</span>
+        </article>
+      </div>
+    </section>
 
-                <div class="saludos">
-                    <p class="p1">
-                        <img class="wave" src="imagenes/wave.gif" height="18"> 
-                        Saludos 
-                        <img class="wave" src="imagenes/wave.gif" height="18">
-                    </p>
-                    <h1>soy Valentín Olivieri!!!1!</h1>
-                    <hr class="hr1">
-                    <p class="p2">
-                        Diseñador Gráfico<br>
-                        Ingeniero de Software<br>
-                        <b><i>Pensador Libre</i></b>
-                    </p>
-                </div>
+    <section class="education section" id="formacion" aria-labelledby="education-title">
+      <div class="section-label"><span>03 / FORMACIÓN</span><span class="small-cross" aria-hidden="true">+</span></div>
+      <div class="section-content">
+        <h2 id="education-title">Siempre <span class="serif">aprendiendo.</span></h2>
+        <p class="section-intro">Un recorrido del diseño al código.</p>
+        <ol class="timeline">
+          <li><div class="study-date">2025 — Actual<span class="current">EN CURSO</span></div><div><h3>CFGS Técnico Superior en Desarrollo de Aplicaciones Multiplataforma</h3><p>INS Baix <span>·</span> Tarragona</p></div><span class="study-arrow" aria-hidden="true">↗</span></li>
+          <li><div class="study-date">2024 — 2025</div><div><h3>2º CFGS Ilustración</h3><p>EADT <span>·</span> Tarragona</p></div><span class="study-arrow" aria-hidden="true">↗</span></li>
+          <li><div class="study-date">2022 — 2024</div><div><h3>1º CFGS Ilustración</h3><p>EASD <span>·</span> Castelló</p></div><span class="study-arrow" aria-hidden="true">↗</span></li>
+          <li><div class="study-date">2019 — 2021</div><div><h3>CFGM Gráfico Impreso</h3><p>Barreira — Arte y Diseño</p></div><span class="study-arrow" aria-hidden="true">↗</span></li>
+          <li><div class="study-date">2016 — 2019</div><div><h3>CFGB Electricidad y Electrónica</h3><p>IES Cabanyal</p></div><span class="study-arrow" aria-hidden="true">↗</span></li>
+        </ol>
+      </div>
+    </section>
 
-                <div class="col-gifs">
-                    <img src="imagenes/buclefliped.gif" title="¿Qué dirás frente a las puertas perladas?">
-                    <img src="imagenes/bucle.gif" title="No hay escapatoria">
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- VENTANA 2: PROGRAMAS INSTALADOS -->
-    <div class="window">
-        <div class="title-bar">
-            <span>PROGRAMAS INSTALADOS</span>
-        </div>
-        <div class="window-content">
-            <div class="superdiv" style="align-items: center;">
-                <div style="flex: 1; text-align: center; padding: 10px;">
-                    <h2>Lista de Software</h2>
-                    <p>Soy estudiante de DAM, apasionado del diseño gráfico y el diseño de videojuegos.</p>
-                    <p>En esta página podréis ver los <sub>lenguajes</sub> que conozco.</p>
-                    <div style="margin-top: 15px;">
-                        <img class="cockroach" src="imagenes/rainbow_cockroach.gif">
-                        <img class="cockroach" src="imagenes/rainbow_cockroach.gif" width="80">
-                        <img class="cockroach" src="imagenes/rainbow_cockroach.gif">
-                    </div>
-                </div>
-
-                <div style="flex: 1; text-align: center; border-left: 2px dashed #b2d8d8; padding-left: 15px;">
-                    <h2>Lenguajes</h2>
-                    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; margin-top: 15px;">
-                        <a href="java.html"><img src="imagenes/java.gif" height="110"></a>
-                        <a href="html.html"><img src="imagenes/html.gif" height="110"></a>
-                        <a href="php.html"><img src="imagenes/php.gif" height="110"></a>
-                        <a href="javascript.html"><img src="imagenes/javascript.gif" height="110"></a>
-                        <a href="kotlin.html"><img src="imagenes/kotlin.gif" height="110"></a>
-                        <a href="sql.html"><img src="imagenes/sql.gif" height="110"></a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- VENTANA 3: PROYECTOS -->
-    <div class="window">
-        <div class="title-bar">
-            <span>PROYECTOS.EXE</span>
-        </div>
-        <div class="window-content">
-            <div class="superdiv">
-                <img class="coffee" src="imagenes/coffee.gif">
-                <div style="text-align: center;">
-                    <h1>Mis Proyectos</h1>
-                    <a href="trabajos.html" title="Sip, aquí es">
-                        <p class="ptrabajos">Aquí están todos mis maravillosos trabajos</p>
-                    </a>
-                </div>
-                <img class="polar" src="imagenes/polar_bear.gif">
-            </div>
-        </div>
-    </div>
-
-    <!-- VENTANA 4: FORMACIÓN / CONTACTO -->
-    <div class="window">
-        <div class="title-bar">
-            <span>FORMACION.EXE</span>
-        </div>
-        <div class="window-content" style="text-align: center;">
-            <h2 style="color: #2b4c5f; margin-bottom: 5px;">Formación Académica</h2>
-            <div style="margin-bottom: 20px; text-align: left; max-width: 500px; margin: 0 auto;">
-                <ul style="list-style-type: none; padding-left: 0; margin: 0;">
-                    <li><strong>CFGS Técnico Superior en Desarrollo de Aplicaciones Multiplataforma</strong><br>INS Baix - Tarragona | 2025 - Actual</li>
-                    <li><strong>2º CFGS Ilustración</strong><br>EADT - Tarragona | 2024 - 2025</li>
-                    <li><strong>1º CFGS Ilustración</strong><br>EASD - Castelló | 2022 - 2024</li>
-                    <li><strong>CFGM Gráfico Impreso</strong><br>Barreira - Arte y Diseño | 2019 - 2021</li>
-                    <li><strong>CFGB Electricidad y Electrónica</strong><br>IES Cabanyal | 2016 - 2019</li>
-                </ul>
-            </div>
-            <hr>
-
-            <div style="margin-top: 15px;">
-                <a href="mailto:oliviericauch@gmail.com">Correo - olviericauch@gmail.com</a>
-            </div>
-        </div>
-    </div>
-    
+    <section class="contact" id="contacto" aria-labelledby="contact-title">
+      <div class="contact-top"><span class="eyebrow">04 / CONTACTO</span><span aria-hidden="true">✳</span></div>
+      <h2 id="contact-title">¿Tienes una idea?<br><span class="serif">Hablemos.</span><a href="mailto:oliviericauch@gmail.com" class="contact-arrow" aria-label="Enviar un correo a Valentín">↗</a></h2>
+      <div class="contact-bottom"><a class="email" href="mailto:oliviericauch@gmail.com">oliviericauch@gmail.com</a><button type="button" class="copy-email" aria-label="Copiar dirección de correo">Copiar correo <span aria-hidden="true">⧉</span></button><span class="copy-status" role="status" aria-live="polite"></span></div>
+    </section>
+  </main>
+  <footer><a class="footer-name" href="#inicio">Valentín Olivieri<span>© <span id="year">2026</span></span></a><span>Diseño, código y curiosidad.</span><a href="#inicio">Volver arriba ↑</a></footer>
 </body>
-
-<script src="index.js"></script>
-
 </html>
