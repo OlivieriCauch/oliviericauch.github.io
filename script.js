@@ -3,7 +3,7 @@ year.textContent = new Date().getFullYear();
 
 const downloadLink = document.querySelector('#final-cut-download');
 const downloadStatus = document.querySelector('.download-status');
-const DOWNLOAD_NAME = downloadLink?.getAttribute('download') || 'FinalCut-Windows-v3.zip';
+const DOWNLOAD_NAME = downloadLink?.getAttribute('download') || 'FinalCut-Windows-v4.zip';
 const PART_COUNT = Number(downloadLink?.dataset.parts || 0);
 let downloading = false;
 
